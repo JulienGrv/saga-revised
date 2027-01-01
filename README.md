@@ -125,7 +125,7 @@ Sometimes the `build.bat` script doesn't work *out-of-the-box*. Check that the p
 
 ### Where can I get a client of the game?
 
-You can download the latest [DiviniaRO2 full client](https://mega.co.nz/#!yZhlkB5S!j6zia8kE_uLZ65WaJavDS-nVvq7-vyDgtGfRIbcmm9E).
+You can download the latest [DiviniaRO2 full client]([https://mega.co.nz/#!yZhlkB5S!j6zia8kE_uLZ65WaJavDS-nVvq7-vyDgtGfRIbcmm9E](https://mega.nz/file/DXAHEKgC#j6zia8kE_uLZ65WaJavDS-nVvq7-vyDgtGfRIbcmm9E)).
 
 ### How do I create a player account?
 
